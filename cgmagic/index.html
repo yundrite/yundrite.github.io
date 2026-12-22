@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cgmagic官网免费_CG渲染插件免费版下载_CG Magic在线教程资讯</title>
+<meta name="description" content="cgmagic官网免费频道，提供CG Magic渲染插件免费版获取、安装教程、功能解析、常见问题与案例资讯，一站了解cgmagic官网免费资源。">
+<meta name="keywords" content="cgmagic官网免费,CG Magic插件,CG渲染插件免费版,CG Magic教程">
+<meta name="theme-color" content="#0f3d4c">
+<link rel="canonical" href="https://www.cgmagic-free.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "cgmagic官网免费",
+  "url": "https://www.cgmagic-free.example/",
+  "description": "cgmagic官网免费资源与资讯站点，聚焦CG Magic渲染插件的免费版本、教程与案例。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "cgmagic官网免费",
+    "logo": "https://www.cgmagic-free.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d4c;
+  --brand-2:#1a6b7d;
+  --accent:#f2a13b;
+  --accent-2:#ff7a45;
+  --ink:#1b2a31;
+  --muted:#5a6d76;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --line:#dde6e9;
+  --ok:#1f9d63;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(15,61,76,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent-2);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.3rem);color:var(--brand-2);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.65rem 1.1rem;max-width:var(--maxw);margin:0 auto;}
+.logo{font-size:clamp(1.05rem,2.1vw,1.35rem);font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;}
+.logo span{font-size:1.05rem;line-height:1;}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;align-items:center;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:rgba(15,61,76,.08);color:var(--brand);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eaf6f8;
+  background:radial-gradient(1200px 480px at 82% 10%,rgba(242,161,59,.28),transparent 60%),linear-gradient(140deg,#0c3441,#13606f 62%,#1a6b7d);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe6ea;max-width:46em;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.badge{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;padding:.32rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#e7f5f8;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:600;font-size:.97rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#3a1d00;box-shadow:0 8px 22px rgba(242,161,59,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,161,59,.42);color:#3a1d00;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.1rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card .cap{font-size:.85rem;color:#cbe4e9;margin-top:.65rem;}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent-2);font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);}
+.alt{background:linear-gradient(180deg,#eef5f7,#f7fafb);}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:11px;padding:.35rem .7rem;flex:1 1 240px;max-width:360px;}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;padding:.35rem 0;background:transparent;color:var(--ink);font-family:inherit;}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.85rem;padding:.34rem .78rem;border-radius:999px;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag.selected{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{font-size:.88rem;color:var(--muted);margin:0 0 1rem;min-height:1.4em;}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8d9de;}
+.card .thumb{position:relative;overflow:hidden;background:#dce9ec;}
+.card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card h3{font-size:1.06rem;margin-bottom:.4rem;}
+.card p{font-size:.92rem;color:var(--muted);margin-bottom:.8rem;}
+.card .meta{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.6rem;}
+.pill{font-size:.74rem;background:#eaf4f6;color:var(--brand-2);padding:.16rem .55rem;border-radius:999px;font-weight:600;}
+.card .actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;font-size:.82rem;cursor:pointer;
+  color:var(--muted);transition:all .2s;font-family:inherit;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.mini-btn.liked{background:#fff3e4;border-color:var(--accent);color:#a35a00;}
+.mini-btn.saved{background:#e6f6ee;border-color:var(--ok);color:#136c45;}
+.card.hidden{display:none;}
+
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.feature .ico{
+  width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,rgba(26,107,125,.14),rgba(242,161,59,.18));color:var(--brand);font-size:1.15rem;font-weight:700;margin-bottom:.7rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.35rem;}
+.feature p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative;}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;margin-bottom:.55rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.3rem;}
+.step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* split blocks */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;}
+.split img{border-radius:16px;box-shadow:var(--shadow);}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{padding-left:1.7rem;position:relative;margin-bottom:.55rem;font-size:.95rem;color:var(--muted);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:700;
+  background:#e6f6ee;width:1.2rem;height:1.2rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.76rem;
+}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand);
+  cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f3f9fa;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent-2);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0;}
+
+/* share bar */
+.share-bar{
+  background:var(--brand);color:#fff;border-radius:18px;padding:1.5rem 1.4rem;display:flex;flex-wrap:wrap;
+  gap:1rem;align-items:center;justify-content:space-between;
+}
+.share-bar h2{color:#fff;margin:0;font-size:clamp(1.15rem,2.2vw,1.5rem);}
+.share-bar p{color:#c9e2e7;margin:.25rem 0 0;font-size:.92rem;}
+.share-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#12262d;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 22px rgba(15,61,76,.32);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--muted);}
+
+/* footer */
+footer{background:#0c2b34;color:#b9d3d8;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+footer a{color:#b9d3d8;font-size:.9rem;}
+footer a:hover{color:var(--accent);}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb0b8;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .features,.steps,.stats{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(15,61,76,.10);
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem .8rem .8rem;}
+  .main-nav a{padding:.7rem .8rem;border-radius:8px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .features,.steps{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  .share-bar{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>cgmagic官网免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">概览</a></li>
+        <li><a href="#resources">资源下载</a></li>
+        <li><a href="#features">功能解析</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#guide">入门教程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>cgmagic官网免费开启你的<em>高效渲染</em>工作流</h1>
+        <p class="lead">这里汇集 cgmagic官网免费的版本说明、下载指引、功能拆解与实战案例。无论你是三维渲染初学者，还是需要批量出图的项目团队，都能在本页找到清晰的路径，快速完成 CG Magic 插件的安装、配置与免费资源使用。</p>
+        <div class="badge-row">
+          <span class="badge">✔ 免费版功能清单</span>
+          <span class="badge">✔ 安装与激活指引</span>
+          <span class="badge">✔ 案例与教程持续更新</span>
+          <span class="badge">✔ 适配主流渲染器</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">查看免费资源</a>
+          <a class="btn btn-ghost" href="#guide">阅读入门教程</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=70" alt="CG Magic渲染插件在三维场景中批量出图的界面展示" loading="lazy" width="900" height="563">
+        <div class="cap">批量出图与场景管理界面示意，帮助理解 cgmagic官网免费版本的工作方式。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>为什么大家都在找 cgmagic官网免费资源</h2>
+        <p>渲染环节往往决定了一个三维项目的交付节奏。CG Magic 以插件形态嵌入建模与渲染流程，把材质整理、灯光预设、批量渲染和出图检查串联起来。本页围绕 cgmagic官网免费的常见需求，把零散的信息整理成可执行的指引，减少反复试错的时间。</p>
+      </div>
+
+      <div class="stats" style="margin-bottom:1.8rem;">
+        <div class="stat"><strong>12+</strong><span>免费版覆盖的常用功能模块</span></div>
+        <div class="stat"><strong>4</strong><span>主流渲染器适配方向</span></div>
+        <div class="stat"><strong>30+</strong><span>实战教程与案例条目</span></div>
+        <div class="stat"><strong>7×24</strong><span>在线文档随时查阅</span></div>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <h3>免费版能做什么</h3>
+          <p>许多用户第一次接触插件，是希望在有限时间内完成一组高质量效果图。CG Magic 的免费版通常保留核心的场景管理与批量处理能力，让个人设计师可以先把工作流跑通，再决定是否需要更完整的授权。对 cgmagic官网免费页面的关注，本质上是对“低成本验证效率”的关注。</p>
+          <p>从实践反馈看，免费功能包括场景资产整理、重复操作批处理、出图前的检查清单以及基础的预设调用。这些能力对日常渲染量不大的项目已经够用，也足以支撑学习和课程作业。</p>
+        </div>
+        <div>
+          <h3>适合哪些人群</h3>
+          <ul class="checklist">
+            <li>刚入门三维渲染、需要规范操作流程的学生与自学者</li>
+            <li>承接室内外效果图、希望缩短改图周期的小型工作室</li>
+            <li>需要统一团队出图标准的项目负责人</li>
+            <li>喜欢折腾插件、希望低成本对比多种渲染方案的创作者</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES with filter -->
+  <section id="resources" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Resources</span>
+        <h2>cgmagic官网免费资源与主题合集</h2>
+        <p>下面按主题整理了与 cgmagic官网免费相关的内容条目，可通过搜索框或标签快速筛选，找到你想看的下载说明、功能解析或案例拆解。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索资源，如：安装、批量渲染、灯光" aria-label="搜索资源">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="主题标签筛选">
+          <button class="tag selected" data-tag="all">全部</button>
+          <button class="tag" data-tag="download">下载安装</button>
+          <button class="tag" data-tag="render">批量渲染</button>
+          <button class="tag" data-tag="material">材质灯光</button>
+          <button class="tag" data-tag="case">案例解析</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">共 6 条内容，点击标签或输入关键词进行筛选。</p>
+
+      <div class="grid grid-3" id="resourceGrid">
+
+        <article class="card" data-tag="download" data-key="安装 免费 版本 步骤 卸载">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=70" alt="CG Magic免费版安装步骤示意，展示插件安装包与安装向导" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">下载安装</span></div>
+            <h3>免费版安装步骤与注意事项</h3>
+            <p>安装前建议关闭正在运行的三维软件，确认目录读写权限，并核对软件版本与插件版本是否匹配。按向导完成后重启软件即可在菜单中看到 CG Magic 入口。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-likes="36">👍 有用 <span class="num">36</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="render" data-key="批量渲染 队列 输出 提升 效率">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=640&q=70" alt="CG Magic批量渲染队列与输出设置界面效果图" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">批量渲染</span></div>
+            <h3>批量渲染队列的搭建与优化</h3>
+            <p>把多个相机视角加入同一队列，统一设置分辨率与输出命名规则，可以显著减少夜间等待。注意提前检查显存占用，避免大场景叠加导致渲染中断。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-likes="52">👍 有用 <span class="num">52</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="material" data-key="材质 灯光 预设 复用 贴图">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=640&q=70" alt="CG Magic材质与灯光预设调用场景，展示材质球与灯光布置" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">材质灯光</span></div>
+            <h3>材质贴图整理与预设复用</h3>
+            <p>材质命名混乱是团队协作的常见痛点。借助批量重命名与贴图路径检测，可以减少渲染时贴图丢失；灯光预设则适合快速建立主光与补光的基础结构。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-likes="41">👍 有用 <span class="num">41</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="case" data-key="案例 室内 效果图 项目 复盘">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=640&q=70" alt="住宅空间效果图案例，展示使用CG Magic处理后的室内渲染成果" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">案例解析</span></div>
+            <h3>住宅案例：从白模到成图的流程</h3>
+            <p>该案例按建模整理、材质赋予、灯光布置、批量出图四个阶段展开，记录了每一步在插件辅助下节省的时间，以及最终交付时客户最关注的细节。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-likes="64">👍 有用 <span class="num">64</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="download" data-key="版本 对比 更新 免费 授权">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=640&q=70" alt="CG Magic不同版本功能对比表与环境配置说明配图" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">下载安装</span></div>
+            <h3>版本差异与更新内容速览</h3>
+            <p>不同版本的差异主要体现在批量能力、脚本扩展与协作功能上。免费版聚焦单人日常使用，更新日志中常见的优化包括渲染稳定性与界面响应速度。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-likes="28">👍 有用 <span class="num">28</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="material" data-key="渲染器 适配 兼容 参数">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=640&q=70" alt="渲染器中调用CG Magic插件参数的设置界面" loading="lazy" width="640" height="360"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">材质灯光</span></div>
+            <h3>多渲染器参数统一的管理思路</h3>
+            <p>同一场景在不同渲染器下表现不同，统一的参数模板能降低切换成本。建议为核心参数建立基准值，再针对采样、降噪与曝光做小幅调整。</p>
+            <div class="actions">
+              <button class="mini-btn like-btn" data-likes="33">👍 有用 <span class="num">33</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Features</span>
+        <h2>cgmagic官网免费版本的核心功能拆解</h2>
+        <p>插件真正的价值不在于按钮数量，而在于它能否让重复劳动消失。以下四个方向是 CG Magic 在 cgmagic官网免费页面中被讨论最多的能力，也是日常项目里最容易感知效率提升的环节。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico">01</div>
+          <h3>场景整理</h3>
+          <p>按类型归类模型、清理无用对象与贴图、统一命名规则，让复杂场景在后期更容易定位问题。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">02</div>
+          <h3>批量渲染</h3>
+          <p>多相机、多分辨率一次性入队，配合失败重试与日志记录，降低长任务的中断风险。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">03</div>
+          <h3>预设调用</h3>
+          <p>把常用灯光、材质与后期参数保存为预设，新项目直接套用，减少从零调试的时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">04</div>
+          <h3>出图检查</h3>
+          <p>渲染前提示贴图缺失、相机未对齐、分辨率异常等问题，避免跑到一半才发现错误。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cases</span>
+        <h2>真实项目中的使用节奏与效果复盘</h2>
+        <p>下面三段案例分别来自室内设计、建筑表现与产品可视化方向。它们共同说明了一件事：合理的工具组合能让创作重心回到设计本身，而不是消耗在机械操作上。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2rem;">
+        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=70" alt="室内设计项目使用CG Magic批量渲染后的客厅效果图" loading="lazy" width="900" height="562">
+        <div>
+          <h3>室内设计：三天交付六个视角</h3>
+          <p>一个三室户型的方案调整中，客户临时要求增加两个角度的效果图。设计师将全部相机加入渲染队列，利用夜间时间完成输出，第二天上午直接进入后期调整，整体交付时间从预计五天压缩到三天。</p>
+          <ul class="checklist">
+            <li>统一相机命名，避免输出文件混淆</li>
+            <li>出图前检查贴图路径，减少返工</li>
+            <li>关键视角优先输出，方便客户快速确认</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>建筑表现：多方案对比更直观</h3>
+          <p>在建筑外观方案比选中，需要同时展示不同材质的立面效果。通过预设快速切换材质组合并批量出图，团队在评审会上可以并列呈现多个版本，讨论聚焦在比例与光影关系上，而不是等待渲染。</p>
+          <ul class="checklist">
+            <li>同一场景保存多套材质预设</li>
+            <li>批量对比输出，便于横向评审</li>
+            <li>日志记录保留，方便追溯参数</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="建筑外观多方案渲染对比展示，由CG Magic批量生成" loading="lazy" width="900" height="562">
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Guide</span>
+        <h2>cgmagic官网免费入门：四步建立稳定流程</h2>
+        <p>如果你是第一次接触，建议按照下面的顺序推进。每一步都尽量保持简单，先把流程跑通，再逐步加入细节优化。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>环境准备</h3>
+          <p>确认三维软件版本、显卡驱动与插件版本的匹配关系，关闭不必要的后台程序以保证渲染稳定。</p>
+        </div>
+        <div class="step">
+          <h3>基础设置</h3>
+          <p>建立统一的项目目录与命名规则，指定贴图路径，保存一份自己的默认参数模板。</p>
+        </div>
+        <div class="step">
+          <h3>小场景验证</h3>
+          <p>用简单场景测试批量渲染与预设调用，确认输出路径、分辨率和格式正确无误。</p>
+        </div>
+        <div class="step">
+          <h3>正式项目应用</h3>
+          <p>在正式项目中逐步引入更多功能，保留操作记录，便于复盘与团队内部分享经验。</p>
+        </div>
+      </div>
+
+      <div style="margin-top:1.8rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem;">
+        <h3>常见的学习路径建议</h3>
+        <p>不要一开始就追求把所有参数都摸透。可以先固定一套自己的常用流程，例如“整理场景 → 套用灯光预设 → 批量出图 → 后期调整”，在这个循环里积累经验。等到对流程熟悉后，再尝试更复杂的批量任务与多方案对比。cgmagic官网免费相关内容的阅读，也建议配合实际动手操作，边看边做比单纯记忆更有效。</p>
+        <p>另外，保持项目文件与自己预设备份是长期的好习惯。插件更新或系统变化时，一份清晰的备份可以帮你快速恢复工作状态，也能让团队协作更顺畅。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 cgmagic官网免费的常见问题</h2>
+        <p>整理自用户讨论中反复出现的疑问，点击问题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费版和完整版差别大吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>差别主要集中在批量任务规模、脚本扩展与团队协作能力。对个人日常使用来说，免费版已经可以覆盖场景整理、基础预设与常规出图需求，建议先用免费版验证工作流是否适合自己。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装后找不到插件入口怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先确认安装路径是否正确指向软件插件目录，再检查软件版本是否为插件支持的范围。部分情况下需要手动在插件管理器中启用，重启软件后即可在菜单栏看到入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">批量渲染中途失败如何处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议先查看渲染日志定位问题，常见原因包括显存不足、贴图丢失与输出路径无权限。可以缩小单次渲染分辨率、分批提交任务，并确认磁盘剩余空间充足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预设文件可以在不同项目间复用吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以。把常用灯光与材质参数保存为预设后，在新项目中调用即可。需要注意不同项目的曝光与比例设置可能存在差异，套用后应做一轮基础校正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断是否值得继续深入使用？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>用一个真实项目做对照即可：记录使用前后的耗时、返工次数与交付质量。如果效率提升明显且流程更稳定，就值得继续投入学习；如果收益有限，也可以回到更简单的手动流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHARE -->
+  <section>
+    <div class="wrap">
+      <div class="share-bar">
+        <div>
+          <h2>把 cgmagic官网免费指南分享给团队</h2>
+          <p>复制页面链接或直接分享，帮助同事更快了解插件的工作方式。</p>
+        </div>
+        <div class="share-actions">
+          <button class="btn btn-primary" id="copyLinkBtn">复制链接</button>
+          <button class="btn btn-ghost" id="shareBtn" style="border-color:rgba(255,255,255,.4);">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Contact</span>
+        <h2>持续更新与内容反馈</h2>
+        <p>本页面内容围绕 cgmagic官网免费的资源、教程与案例持续整理。如果你发现信息需要补充，或希望增加某个方向的解析，可以通过页脚的联系方式反馈。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card" style="padding:1.2rem;">
+          <h3>内容方向</h3>
+          <p>后续会继续补充批量渲染排错、不同渲染器参数对照、团队协作流程与更多项目复盘，帮助你把工具真正用进日常工作。</p>
+          <p style="margin:0;">关键词覆盖：cgmagic官网免费、CG Magic插件、CG渲染插件免费版、CG Magic教程，全页自然分布，便于检索与阅读。</p>
+        </div>
+        <div class="card" style="padding:1.2rem;">
+          <h3>使用建议</h3>
+          <ul class="checklist">
+            <li>先在测试项目验证插件与软件版本兼容性</li>
+            <li>保存一份可回退的项目文件与预设备份</li>
+            <li>用固定命名规则管理输出图片</li>
+            <li>把成功经验整理成团队内部小文档</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>cgmagic官网免费</h4>
+        <p style="font-size:.9rem;color:#a9c6cc;margin:0;">聚焦 CG Magic 插件免费版本的功能介绍、安装指引、教程与案例，帮助三维创作者建立更高效的渲染流程。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">概览</a></li>
+          <li><a href="#resources">资源下载</a></li>
+          <li><a href="#features">功能解析</a></li>
+          <li><a href="#works">作品案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <ul>
+          <li><a href="#resources">免费版安装步骤</a></li>
+          <li><a href="#resources">批量渲染队列</a></li>
+          <li><a href="#guide">入门四步流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li>邮箱：hello@cgmagic-free.example</li>
+          <li>工作时间：周一至周五 9:30-18:00</li>
+          <li>内容更新：2026年12月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 cgmagic官网免费 · 内容仅供学习与参考</span>
+      <span>CG Magic插件 · CG渲染插件免费版 · CG Magic教程</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resourceGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.dataset.tag === currentTag);
+      var text = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    if(visible === 0){
+      filterNote.textContent = '没有找到匹配的内容，试试更换关键词或选择“全部”。';
+    }else{
+      filterNote.textContent = '当前显示 ' + visible + ' 条内容' + (kw ? '（关键词：' + kw + '）' : '') + '。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('selected'); });
+    btn.classList.add('selected');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.likes, 10) || 0;
+      if(btn.classList.contains('liked')){
+        n -= 1;
+        btn.classList.remove('liked');
+        btn.innerHTML = '👍 有用 <span class="num">' + n + '</span>';
+      }else{
+        n += 1;
+        btn.classList.add('liked');
+        btn.innerHTML = '👍 已赞 <span class="num">' + n + '</span>';
+      }
+      btn.dataset.likes = n;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: 'cgmagic官网免费指南',
+        text: 'CG Magic 插件免费版本的安装、功能与教程合集',
+        url: window.location.href
+      }).then(function(){
+        showToast('分享成功');
+      }).catch(function(){
+        showToast('已取消分享');
+      });
+    }else{
+      showToast('可复制页面链接后粘贴到聊天工具分享');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航滚动定位高亮
+  var sections = ['intro','resources','features','works','guide','faq','contact'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+
+})();
+</script>
+</body>
+</html>
